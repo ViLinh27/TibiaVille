@@ -53,9 +53,11 @@ button{
 a:hover,
 button:hover,
 .map_wrapper>*:hover,
-nav *:hover{
-    transform: scale(1.03);
+nav *:hover,
+.header-img:hover{
+    transform: scale(1.04);
     text-decoration: underline;
+    cursor: pointer;
 }
 /*---- MAIN ----*/
 .app{
