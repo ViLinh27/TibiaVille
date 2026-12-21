@@ -1,0 +1,26 @@
+- Witch folk stuff
+	- Witch dance by Florence and the machine
+	- Drumming song by Florence and the machine
+	- hold on alexia evyllyn
+	- 
+
+- Musical theatre
+	- Epic the musical
+		- Thunder bringer
+		- Get in the water
+		- Warrior of the mind
+	- Death note musical concept
+		- Where is the justice
+	- Phantom of the opera
+		-  Angel of Music
+		- Masquerade
+	- Jekyll and Hyde
+		- Confrontation
+- Pop
+	- Rush by Troy Sevan
+	- Sawadika by Lisa
+- Reggaton- esque because I know nothing except people called Despacito reggaton
+	-  Despacito
+	- Does Gasolina count?
+		- Specifically the Bhangra remix
+
