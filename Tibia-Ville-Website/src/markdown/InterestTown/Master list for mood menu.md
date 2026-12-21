@@ -1,0 +1,54 @@
+- Code projects
+  - web dev
+  - streamlit
+  - godot
+- crochet
+- make zine
+- knitting
+- storyboarding
+- animation
+- drawing Ons
+- game design
+  - conclave rpg
+  - hotel game
+- studying Italian
+- watching bluey (italian)
+- upcycling
+- bookbinding
+- reading novel
+- reading nonfiction
+- researching christian mysticism
+- researching mythology
+- worldbuilding
+- writing SoDaF
+- writing MiAB
+- watching COTT
+- playing animal crossing
+- playing tomodachi life
+- koriko rpg
+- cryptid apothecary rpg
+- one page left rpg
+- journaling
+- embroidery
+- researching funeral industry
+- watching taskmaster
+- junk journaling
+- writing book reviews
+- writing film/ show reviews
+- paper maché
+- essay writing
+- watching drawing / art videos
+- watching fashion videos
+- playing Mariokart
+- read manga
+- play card games
+- game art assets
+- caricature research
+- read comics
+- studying Japanese
+- outline stories
+  - sodaf
+  - miab
+  - fortuneteller
+  - fanfic
+- OC culture research
