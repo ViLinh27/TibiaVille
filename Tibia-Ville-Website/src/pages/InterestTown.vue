@@ -1,4 +1,6 @@
-<!-- <script setup lang="ts"></script> -->
+<script setup lang="ts">
+import DisplayMD from '@/components/DisplayMD.vue';
+</script>
 
 <template>
   <div>
